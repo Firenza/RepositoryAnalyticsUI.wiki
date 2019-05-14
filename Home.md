@@ -1,5 +1,6 @@
 Welcome to the RepositoryAnalyticsUI wiki!
 
+The following is docker compose file to get the UI and it's dependencies up and running in docker
 
 ```docker
 version: '3.4'
