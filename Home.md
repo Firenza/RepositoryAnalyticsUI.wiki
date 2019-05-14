@@ -1,7 +1,7 @@
 Welcome to the RepositoryAnalyticsUI wiki!
 
 
-```docker-compose
+```docker
 version: '3.4'
 
 services:
